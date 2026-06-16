@@ -1,0 +1,11 @@
+# Normaliza finales de línea a LF en el repo (evita líos CRLF/LF entre Windows y WSL).
+* text=auto eol=lf
+
+# Binarios: nunca tocar.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.pdf  binary
+*.docx binary
+*.zip  binary
+*.jar  binary

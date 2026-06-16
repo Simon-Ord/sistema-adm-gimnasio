@@ -1,0 +1,33 @@
+# --- Maven ---
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+release.properties
+dependency-reduced-pom.xml
+
+# --- Java ---
+*.class
+*.jar
+*.war
+hs_err_pid*
+
+# --- IDEs ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+bin/
+
+# --- OS ---
+Thumbs.db
+.DS_Store
+
+# --- Config local con credenciales (NO versionar) ---
+src/main/resources/db.properties
+CLAUDE.md
+docs/
